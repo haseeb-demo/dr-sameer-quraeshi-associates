@@ -1,0 +1,9 @@
+# /Dr. Sameer Quraeshi & Associates/
+
+Canonical Origin: https://haseeb-demo.github.io/dr-sameer-quraeshi-associates
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/dr-sameer-quraeshi-associates/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/dr-sameer-quraeshi-associates/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/dr-sameer-quraeshi-associates/robots.txt): Crawler rules and permissions.
